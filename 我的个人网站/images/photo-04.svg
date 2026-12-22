@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="书桌与台灯插画">
+  <rect width="800" height="600" fill="#f5efe4"/>
+  <rect y="440" width="800" height="160" fill="#cbb08f"/>
+  <path d="M470 252 380 440h264Z" fill="#f7d98c" opacity="0.5"/>
+  <path d="M420 188h120l40 82H380Z" fill="#c96a4b"/>
+  <rect x="470" y="270" width="16" height="118" rx="8" fill="#a44e32"/>
+  <rect x="430" y="384" width="96" height="18" rx="9" fill="#a44e32"/>
+  <rect x="120" y="398" width="182" height="34" rx="6" fill="#6f8f6b" transform="rotate(-4 211 415)"/>
+  <rect x="128" y="370" width="168" height="30" rx="6" fill="#d9a441" transform="rotate(3 212 385)"/>
+  <circle cx="200" cy="120" r="46" fill="#d9a441" opacity="0.2"/>
+</svg>

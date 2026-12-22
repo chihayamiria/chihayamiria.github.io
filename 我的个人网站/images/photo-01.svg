@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="晨雾山峦插画">
+  <defs>
+    <linearGradient id="p1-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde7d3"/>
+      <stop offset="0.55" stop-color="#f8d0a6"/>
+      <stop offset="1" stop-color="#f4e3cd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p1-sky)"/>
+  <circle cx="556" cy="196" r="110" fill="#e8a13c" opacity="0.16"/>
+  <circle cx="556" cy="196" r="70" fill="#e8a13c"/>
+  <path d="M0 432 180 268 318 400 470 250 660 432Z" fill="#c0ad93" opacity="0.7"/>
+  <path d="M320 432 470 250 640 432 800 300 800 432Z" fill="#9d8b74" opacity="0.55"/>
+  <path d="M0 600V474l160-92 170 98 150-72 150 86 170-98v204Z" fill="#5f5648"/>
+  <path d="M0 600V534l220-62 240 76 340-94v146Z" fill="#413a31"/>
+</svg>

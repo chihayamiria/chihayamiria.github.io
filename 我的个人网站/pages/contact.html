@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>联系我 · 周念湘的个人网站</title>
+<meta name="description" content="联系周念湘：留言表单、邮箱与常见问题。表单的填写校验由 CSS 完成。">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">满</span>
+      <span class="brand-text">
+        <span class="brand-name">周念湘</span>
+        <span class="brand-sub">PERSONAL SITE</span>
+      </span>
+    </a>
+    <input class="nav-toggle" type="checkbox" id="navToggle" aria-label="导航菜单开关">
+    <label class="nav-burger" for="navToggle">
+      <span></span><span></span><span></span>
+      <span class="sr-only">打开或关闭导航菜单</span>
+    </label>
+    <nav class="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="about.html">关于我</a></li>
+        <li><a href="gallery.html">生活相册</a></li>
+        <li><a href="notes.html">随笔</a></li>
+        <li><a href="contact.html" class="is-active">联系我</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="当前位置">
+        <a href="../index.html">首页</a>
+        <span>/</span>
+        <span>联系我</span>
+      </nav>
+      <h1 class="page-title">联系我</h1>
+      <p class="page-lead">不管是约拍照、聊咖啡，还是单纯想说声你好，都可以。我通常两天之内回复。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split-7-5">
+
+      <div>
+        <div class="sec-head">
+          <p class="sec-eyebrow"><img src="../icons/chat.svg" width="16" height="16" alt=""> Drop a Line</p>
+          <h2 class="sec-title">给我<span>留个言</span></h2>
+          <p class="sec-desc">带「必填」的字段需要认真填一下，填错格式的话，下面的提示会自己冒出来。</p>
+        </div>
+
+        <form class="form-grid" action="contact.html" method="get">
+
+          <div class="field">
+            <label for="cf-name">你的称呼 <span class="opt">必填</span></label>
+            <input id="cf-name" name="name" type="text" placeholder=" " required>
+            <p class="err">留个称呼吧，我好知道怎么叫你。</p>
+          </div>
+
+          <div class="field">
+            <label for="cf-mail">邮箱 <span class="opt">必填</span></label>
+            <input id="cf-mail" name="email" type="email" placeholder=" " required>
+            <p class="err">这个邮箱看起来不太对，要不要再检查一下？</p>
+          </div>
+
+          <div class="field field--full">
+            <label for="cf-topic">想聊的话题 <span class="opt">可选</span></label>
+            <select id="cf-topic" name="topic">
+              <option value="">请选一个话题</option>
+              <option value="photo">聊聊拍照</option>
+              <option value="coffee">聊聊咖啡</option>
+              <option value="hike">约一次徒步</option>
+              <option value="write">聊聊写作</option>
+              <option value="other">其它</option>
+            </select>
+          </div>
+
+          <div class="field field--full">
+            <label for="cf-msg">想说的话 <span class="opt">必填</span></label>
+            <textarea id="cf-msg" name="message" placeholder=" " required></textarea>
+            <p class="err">至少写一句吧，哪怕只是「你好」。</p>
+          </div>
+
+          <div class="field field--full">
+            <label class="check-row" for="cf-copy">
+              <input id="cf-copy" name="copy" type="checkbox" value="yes">
+              <span>同意我把你的来信内容（隐去称呼与邮箱）整理进随笔里。</span>
+            </label>
+          </div>
+
+          <div class="field--full">
+            <div class="hero-actions">
+              <button class="btn btn--primary" type="submit">发送留言 <img src="../icons/arrow-right.svg" width="16" height="16" alt=""></button>
+              <button class="btn btn--ghost" type="reset">重新填写</button>
+            </div>
+          </div>
+
+        </form>
+
+        <div class="callout">
+          <img src="../icons/info.svg" width="20" height="20" alt="">
+          <p>这个网站是纯静态的，表单不会真的把内容发出去。等你有了自己的服务器或者邮箱服务，把 form 标签里的 action 换成对应地址就能用。</p>
+        </div>
+      </div>
+
+      <aside class="stack">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-icon"><img src="../icons/mail.svg" width="24" height="24" alt=""></span>
+            <h3 class="card-title">怎么找到我</h3>
+          </div>
+          <div class="info-row">
+            <span class="info-icon"><img src="../icons/mail.svg" width="20" height="20" alt=""></span>
+            <div>
+              <p class="info-label">邮箱</p>
+              <p class="info-value">nianxiang@example.com</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon"><img src="../icons/chat.svg" width="20" height="20" alt=""></span>
+            <div>
+              <p class="info-label">微信</p>
+              <p class="info-value">nianxiang_cs</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon"><img src="../icons/location.svg" width="20" height="20" alt=""></span>
+            <div>
+              <p class="info-label">常住</p>
+              <p class="info-value">长沙 · 岳麓区</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon"><img src="../icons/clock.svg" width="20" height="20" alt=""></span>
+            <div>
+              <p class="info-label">回复时间</p>
+              <p class="info-value">通常两天之内</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card--sage">
+          <div class="card-head">
+            <span class="card-icon"><img src="../icons/mountain.svg" width="24" height="24" alt=""></span>
+            <h3 class="card-title">最近想约的事</h3>
+          </div>
+          <ul class="f-list">
+            <li><span>找搭子走一趟徽杭古道</span></li>
+            <li><span>想找人一起拍老街的清晨</span></li>
+            <li><span>交换一本你最喜欢的书</span></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="sec-head sec-head--center">
+        <p class="sec-eyebrow"><img src="../icons/info.svg" width="16" height="16" alt=""> FAQ</p>
+        <h2 class="sec-title">也许会有人问的<span>三个问题</span></h2>
+      </div>
+
+      <details class="acc" open>
+        <summary>
+          <span class="sum-text">可以转载你拍的照片和文章吗？</span>
+        </summary>
+        <div class="acc-body">
+          <p>个人用途、注明出处和链接的，可以直接转，不用事先问我。商业用途、需要改动内容、或者要放到付费内容里的，请先写信说一声，一般都会同意。</p>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>
+          <span class="sum-text">你用的是什么相机？</span>
+        </summary>
+        <div class="acc-body">
+          <p>平时带一台用了六年的入门微单，配一个三十五毫米的定焦。包里还会塞一台修好的老胶片机，只在心情特别好的时候用。手机也拍，因为最好的相机就是你手边那台。</p>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>
+          <span class="sum-text">能帮我看看我拍的照片吗？</span>
+        </summary>
+        <div class="acc-body">
+          <p>可以，但我只会说一件我觉得好的地方和一件可以再试试的地方，不太会做技术分析。把照片发到邮箱就行，三五张一次最好，我会在回复里认真写几句。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap section--tight">
+    <div class="card-highlight">
+      <h2>那就先这样</h2>
+      <p>谢谢你一路看到这里。如果这个网站让你想起了某个人、某个下午，或者某件一直想做的事，那它就没白做。</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="../index.html">回到首页 <img src="../icons/arrow-right.svg" width="16" height="16" alt=""></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="f-brand">周念湘</p>
+      <p class="f-note">一个在城市里认真生活的人。这里放着我拍的照片、写过的字，和一些没什么用但很开心的小事。</p>
+    </div>
+    <div>
+      <h2 class="f-title">逛一逛</h2>
+      <ul class="f-list">
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="about.html">关于我</a></li>
+        <li><a href="gallery.html">生活相册</a></li>
+        <li><a href="notes.html">随笔</a></li>
+        <li><a href="contact.html">联系我</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="f-title">找到我</h2>
+      <ul class="f-list">
+        <li><a href="mailto:nianxiang@example.com">nianxiang@example.com</a></li>
+        <li><span>微信：nianxiang_cs</span></li>
+        <li><span>长沙 · 岳麓区</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="f-title">关于这个网站</h2>
+      <p class="f-note">用纯 HTML5 与 CSS3 手写，没有借助任何脚本和框架，导航折叠、面板展开与表单提示都由 CSS 完成。</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 周念湘 · 内容原创，转载请注明出处</p>
+    <p>最后一次更新：2026 年 12 月</p>
+  </div>
+</footer>
+
+</body>
+</html>

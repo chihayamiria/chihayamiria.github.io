@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="周念湘的头像插画">
+  <defs>
+    <linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9e7dd"/>
+      <stop offset="1" stop-color="#e8dcc8"/>
+    </linearGradient>
+    <linearGradient id="av-shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cf7355"/>
+      <stop offset="1" stop-color="#a44e32"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#av-bg)"/>
+  <circle cx="326" cy="72" r="48" fill="#d9a441" opacity="0.3"/>
+  <circle cx="66" cy="326" r="32" fill="#6f8f6b" opacity="0.24"/>
+  <path d="M84 400c0-64 52-102 116-102s116 38 116 102Z" fill="url(#av-shirt)"/>
+  <rect x="178" y="222" width="44" height="70" rx="20" fill="#e8b48f"/>
+  <circle cx="200" cy="174" r="78" fill="#f0c3a0"/>
+  <circle cx="124" cy="182" r="13" fill="#e8b48f"/>
+  <circle cx="276" cy="182" r="13" fill="#e8b48f"/>
+  <path d="M124 178a76 76 0 0 1 152 0c-6-26-34-40-76-40s-70 14-76 40Z" fill="#3f3a34"/>
+  <circle cx="175" cy="184" r="7" fill="#3f3a34"/>
+  <circle cx="225" cy="184" r="7" fill="#3f3a34"/>
+  <path d="M184 210q16 15 32 0" stroke="#b5714f" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M164 300c12 24 60 24 72 0" stroke="#ffffff" stroke-width="6" fill="none" opacity="0.45"/>
+</svg>
