@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="手冲咖啡插画">
+  <rect width="800" height="600" fill="#f8efe3"/>
+  <rect y="424" width="800" height="176" fill="#e3c9a8"/>
+  <ellipse cx="400" cy="486" rx="152" ry="20" fill="#d3b28c" opacity="0.65"/>
+  <circle cx="392" cy="186" r="86" fill="#e9c98a" opacity="0.22"/>
+  <path d="M300 302h200l-24 150a30 30 0 0 1-30 26H354a30 30 0 0 1-30-26Z" fill="#ffffff" stroke="#d8c3ab" stroke-width="4"/>
+  <ellipse cx="400" cy="304" rx="98" ry="16" fill="#6b4425"/>
+  <path d="M498 332h38a42 42 0 0 1 0 84h-32" fill="none" stroke="#d8c3ab" stroke-width="16" stroke-linecap="round"/>
+  <path d="M356 252c-14-18 14-30 0-48" stroke="#cbb8a1" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M400 242c-14-18 14-30 0-48" stroke="#cbb8a1" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M444 252c-14-18 14-30 0-48" stroke="#cbb8a1" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

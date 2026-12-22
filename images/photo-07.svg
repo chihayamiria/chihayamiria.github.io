@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="湖上日落插画">
+  <defs>
+    <linearGradient id="p7-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c79a"/>
+      <stop offset="0.5" stop-color="#f3a68e"/>
+      <stop offset="1" stop-color="#e7b48f"/>
+    </linearGradient>
+    <linearGradient id="p7-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f7488"/>
+      <stop offset="1" stop-color="#35525f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="380" fill="url(#p7-sky)"/>
+  <circle cx="400" cy="352" r="104" fill="#f6b45c" opacity="0.28"/>
+  <circle cx="400" cy="352" r="66" fill="#f6b45c"/>
+  <rect y="380" width="800" height="220" fill="url(#p7-sea)"/>
+  <rect x="336" y="380" width="128" height="104" fill="#f6b45c" opacity="0.34"/>
+  <path d="M120 428h120M540 428h150M220 472h180M520 500h160M100 520h140" stroke="#8fb2c2" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+</svg>

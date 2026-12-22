@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="一棵树插画">
+  <rect width="800" height="600" fill="#eef2e8"/>
+  <circle cx="648" cy="132" r="60" fill="#e9c98a" opacity="0.85"/>
+  <path d="M0 480c140-40 260 40 400 0s260-40 400 0v120H0Z" fill="#c3d5b8"/>
+  <path d="M382 486q-10-94 6-146h24q16 52 6 146Z" fill="#9a7250"/>
+  <circle cx="400" cy="252" r="112" fill="#7fa276"/>
+  <circle cx="316" cy="302" r="76" fill="#8fb185"/>
+  <circle cx="484" cy="302" r="76" fill="#6f8f6b"/>
+  <circle cx="400" cy="330" r="58" fill="#8fb185" opacity="0.85"/>
+  <circle cx="250" cy="500" r="7" fill="#d9a441"/>
+  <circle cx="300" cy="516" r="5" fill="#c96a4b"/>
+  <circle cx="560" cy="506" r="7" fill="#d9a441"/>
+  <circle cx="606" cy="522" r="5" fill="#c96a4b"/>
+</svg>
